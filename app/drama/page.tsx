@@ -1,4 +1,4 @@
-import CategoryLayout from "@/components/CategoryLayout"
+import CategoryLayout from "../../components/CategoryLayout"
 
 const dramaContents = [
   { id: "1", title: "Oylik Salom", poster: "", isPremium: false, rating: 8.2 },

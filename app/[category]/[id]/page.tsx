@@ -3,7 +3,7 @@
 import { useState } from "react"
 import { useParams } from "next/navigation"
 import { Play, Share2, Heart } from "lucide-react"
-import VideoPlayer from "@/components/VideoPlayer"
+import VideoPlayer from "../../../components/VideoPlayer"
 
 // Mock data for demonstration
 const contentData: Record<string, any> = {

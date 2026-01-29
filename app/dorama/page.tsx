@@ -1,4 +1,4 @@
-import CategoryLayout from "@/components/CategoryLayout"
+import CategoryLayout from "../../components/CategoryLayout"
 
 const doramaContents = [
   { id: "1", title: "Boys Over Flowers", poster: "", isPremium: false, rating: 8.3 },

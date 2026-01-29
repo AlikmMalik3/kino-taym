@@ -1,4 +1,4 @@
-import CategoryLayout from "@/components/CategoryLayout"
+import CategoryLayout from "../../components/CategoryLayout"
 
 const kinoContents = [
   { id: "1", title: "The Shawshank Redemption", poster: "", isPremium: true, rating: 9.3 },

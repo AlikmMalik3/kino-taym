@@ -1,4 +1,4 @@
-import CategoryLayout from "@/components/CategoryLayout"
+import CategoryLayout from "../../components/CategoryLayout"
 
 const serialContents = [
   { id: "1", title: "Breaking Bad", poster: "", isPremium: true, rating: 9.5 },

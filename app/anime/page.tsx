@@ -1,4 +1,4 @@
-import CategoryLayout from "@/components/CategoryLayout"
+import CategoryLayout from "../../components/CategoryLayout"
 
 const animeContents = [
   { id: "1", title: "Attack on Titan", poster: "", isPremium: false, rating: 9.0 },
